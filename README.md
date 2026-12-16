@@ -2,7 +2,7 @@
 
 
 
-This is the desktop version of the VR conversation training application ConVRsations (https://github.com/Raven0227/Beratungszimmer). Developed in Unity 6.3 (URP).
+This is the desktop version of the VR conversation training application ConVRsations (https://github.com/kris-trg/ConVRsations). Developed in Unity 6.3 (URP).
 
 It simulates a counseling video call.
 
